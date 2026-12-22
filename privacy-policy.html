@@ -68,12 +68,16 @@
 <body>
 <main>
   <h1>Privacy Policy for BrightWake</h1>
-  <p class="meta">Last updated 12 August 2026</p>
+  <p class="meta">Last updated 22 December 2026</p>
 
   <div class="lede">
-    <p><strong>BrightWake collects nothing, sends nothing, and has no servers.</strong>
-    The app makes no network requests of any kind. Everything you create in it
-    stays on your device.</p>
+    <p><strong>BrightWake has no accounts and no servers of its own.</strong>
+    Your alarms, tones, photos and wake-up history stay on your device. The
+    one thing that leaves it is anonymous crash reports and usage statistics,
+    sent through Google Firebase so bugs can be found and fixed &mdash; and
+    you can switch that off in Settings. Messages from us and the AI
+    assistant are separate switches, and both are off unless you turn them
+    on.</p>
   </div>
 
   <h2>What the app stores, and where</h2>
@@ -89,25 +93,222 @@
       file or a photo, BrightWake copies it into its own storage and uses that
       copy. It does not keep a link back into your library, and it does not
       read anything you did not explicitly pick.</li>
+    <li><strong>Edited copies.</strong> Cropping a photo or trimming a sound
+      writes a second file next to the original, and keeps the original so
+      the edit can be changed later. Deleting the tone or wallpaper removes
+      both.</li>
+    <li><strong>Your wake-up history</strong> — when each alarm rang and
+      whether you dismissed it, snoozed it or missed it — in the same local
+      database, so the app can show you how you have been getting up. It is
+      kept for about four months and is not sent anywhere, except as the
+      summary counts described under &ldquo;AI assistant&rdquo;, if you turn
+      that on and ask about it.</li>
+    <li><strong>Alarm profiles, travel and puzzle settings</strong> — the
+      names of your alarm profiles and which alarms each holds; while you
+      travel, the time zone you call home; and, if you use Adapt difficulty,
+      the level each puzzle alarm has reached. All of it stays on your
+      device.</li>
   </ul>
+  <h2>Crash reports and usage statistics</h2>
+  <p>BrightWake uses two Google services, Firebase Crashlytics and Google Analytics
+     for Firebase, to learn when the app crashes and which features are used.
+     Together with the optional &ldquo;Tips and news&rdquo; and &ldquo;AI
+     assistant&rdquo; described below, this is the app&rsquo;s only use of
+     the internet. Nothing an alarm needs
+     depends on it: with no connection the app works exactly the same, and
+     reports simply wait.</p>
+  <p>You can switch it off at any time in Settings, under &ldquo;Share crash
+     reports and usage&rdquo;. Nothing further is collected once it is off.</p>
+  <ul>
+    <li><strong>Crash reports</strong> &mdash; what went wrong and where in the
+        code, the app version, your device model and operating system version,
+        and when it happened.</li>
+    <li><strong>Usage statistics</strong> &mdash; counts of things like opening
+        the app, saving an alarm and which type it was, plus general
+        information such as your device model, operating system, language and
+        country.</li>
+    <li>These are linked to a random identifier created for this installation,
+        not to your name, an account or an advertising identifier. Advertising
+        identifiers are switched off.</li>
+    <li>What you create is never sent: no alarm labels or times, no tones, no
+        photos and no wake-up history.</li>
+    <li>Google processes this data on our behalf under its own privacy policy,
+        at <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
+  </ul>
+
+  <h2>Tips and news</h2>
+  <p>The Reminders screen has a &ldquo;Tips and news&rdquo; switch. It is off
+     unless you turn it on. While it is on, BrightWake can receive occasional
+     messages from us through Firebase Cloud Messaging, a Google service.</p>
+  <ul>
+    <li>Turning it on gives your device a push token, a random identifier
+        that lets a message reach it. The token says nothing about who you
+        are.</li>
+    <li>Turning it off deletes the token, and no token exists if you never
+        turned it on.</li>
+    <li>Messages are written in each of the app&rsquo;s languages, so your
+        device is listed under the language the app is set to. Otherwise
+        everyone who has it on gets the same messages. Nothing about your
+        alarms or how you use the app is used to choose them.</li>
+    <li>The other reminders on that screen are separate: they are worked out
+        on your device and use no internet at all.</li>
+  </ul>
+
+  <h2>AI assistant</h2>
+  <p>The Ask button on the Alarms screen opens an optional AI assistant. It
+     is off unless you turn it on, and it asks first, explaining what is
+     sent. It is answered by Google Gemini through Firebase AI Logic, a
+     Google service, so it needs the internet; nothing else in the app
+     does.</p>
+  <ul>
+    <li>What you type in the chat is sent to Google to be answered.</li>
+    <li>The microphone button types what you say into the message box. Your
+        phone&rsquo;s own speech service turns it into text &mdash;
+        Google&rsquo;s on Android, Apple&rsquo;s on iPhone, on the iPhone
+        itself where your language allows. BrightWake receives only the text and
+        keeps no recording, and nothing reaches the assistant until you press
+        Send.</li>
+    <li>Your alarms &mdash; labels, times, repeat days, whether each is on,
+        and its type &mdash; are sent only when a question needs them, as
+        the assistant answers it.</li>
+    <li>Your wake-up history is sent only as summary counts &mdash; how many
+        wake-ups were on time, snoozed or missed, by weekday &mdash; and only
+        when a question needs it. Individual wake-ups are never sent.</li>
+    <li>Never sent: photos, sounds, or anything at all while the assistant
+        is off.</li>
+    <li>Each message also carries a check from Firebase App Check, which on
+        Android uses Google Play Integrity to confirm the request comes from
+        the real BrightWake app as installed from Google Play. Google sees the
+        app and whether it is genuine; the check carries nothing you wrote and
+        no alarms, and it is made only when you send a message.</li>
+    <li>When you ask it to, the assistant sets, changes, switches off or
+        deletes alarms on your device. Each change shows Undo, and the change
+        itself is made on your device, not by Google.</li>
+    <li>While the assistant is in beta it uses Google&rsquo;s free service,
+        under which Google may use these chats to improve its products. The
+        chat itself is kept only on your device and is cleared when you turn
+        the assistant off.</li>
+  </ul>
+
+  <h2>Reminders</h2>
+  <p>The Reminders screen offers five optional notifications: a bedtime
+     reminder, a warning when no alarm is set for tomorrow, a weekly summary,
+     your streak, and a tip when you have been snoozing a lot. Each has its
+     own switch and all of them are off until you turn them on.</p>
+  <ul>
+    <li>They are worked out on your device, from your own alarms and wake-up
+        history, and scheduled by the device itself.</li>
+    <li>They use no internet. Nothing about them, and nothing they are
+        calculated from, is sent to us or to anyone else.</li>
+    <li>Turning a reminder off cancels it. Which ones you have on is stored
+        only in the app&rsquo;s settings on your device.</li>
+  </ul>
+
+  <h2>Home-screen widgets</h2>
+  <p>BrightWake offers two optional clock widgets for your home screen. One shows
+     the time, the date and when your next alarm will ring; the other shows
+     the time and the date. They appear only if you add them.</p>
+  <ul>
+    <li>To show the next alarm, the app gives the widget the times and repeat
+        days of your alarms that are switched on, your 12-hour or 24-hour
+        choice and your theme&rsquo;s colours. Labels, tones and photos are
+        not included.</li>
+    <li>That copy stays on your device. On iPhone it is kept in a storage area
+        shared only between BrightWake and its own widget; on Android the widget is
+        drawn from BrightWake&rsquo;s own settings. Nothing about the widgets is
+        sent to us or to anyone else, and they use no internet.</li>
+    <li>A widget is visible on your home screen, so anyone who can see your
+        screen can see the time of your next alarm. Remove the widget if you
+        would rather they could not.</li>
+  </ul>
+
+  <h2>Stopping collection and deleting data</h2>
+  <p>BrightWake has no accounts, so the data described above cannot be tied to
+     you by name, and there is no profile for us to look up.</p>
+  <ul>
+    <li><strong>To stop crash reports and usage statistics</strong>, turn off
+        &ldquo;Share crash reports and usage&rdquo; in Settings. It takes
+        effect at once.</li>
+    <li><strong>To stop messages from us</strong>, turn off &ldquo;Tips and
+        news&rdquo;. That deletes the push token.</li>
+    <li><strong>To stop the AI assistant</strong>, turn off &ldquo;AI
+        assistant&rdquo; in Settings. Nothing more is sent, and the chat is
+        cleared.</li>
+    <li><strong>To remove everything on your device</strong>, uninstall the
+        app. That deletes your alarms, tones, photos, wake-up history and
+        settings, and the installation&rsquo;s random identifier with
+        them.</li>
+    <li>Reports already sent are kept by Google for a limited time &mdash;
+        crash reports for 90 days &mdash; and then deleted. Because they
+        carry no name or account, we cannot pick out one person&rsquo;s
+        reports to delete them sooner.</li>
+  </ul>
+
+  <h2>Sending feedback</h2>
+  <p>Settings has a &ldquo;Send feedback&rdquo; option. It does not send
+     anything itself: it opens a draft in whatever email app you already
+     use, with the message you typed, and nothing leaves your device unless
+     you tap send there.</p>
+  <ul>
+    <li>The draft is pre-filled with the app version, your platform and OS
+        version, and which alarm permissions are missing &mdash; so a report
+        about an alarm not ringing can be acted on.</li>
+    <li>You can read and edit all of it before sending, and delete the draft
+        instead if you would rather not.</li>
+    <li>No alarms, tones, photos or identifiers are included.</li>
+  </ul>
+
+  <h2>Keeping the app up to date</h2>
+  <p>On Android, BrightWake asks the Play Store app already on your phone whether
+     a newer version exists. That is a message between two apps on the same
+     device &mdash; BrightWake opens no connection, and the Play Store, which
+     checks for updates anyway, is the one that uses the network.</p>
+  <p>If an update is marked as required, Google Play shows its own update
+     screen and installs it. BrightWake sends nothing and receives nothing about
+     you.</p>
+  <p>Settings also has a &ldquo;Check for update&rdquo; option, which makes the
+     same local ask and either tells you the app is up to date or opens your
+     app&rsquo;s page in the Play Store. Nothing about you is sent either
+     way.</p>
+  <p>There is no equivalent on iPhone. Apple provides no way for an app to ask
+     what the latest version is, so updates there are handled by the App Store
+     itself and the option is not shown.</p>
+
+  <h2>Rating the app</h2>
+  <p>Settings has a &ldquo;Rate app&rdquo; option, and a one-time prompt
+     appears after your first alarm. Neither sends us anything.</p>
+  <p>With a connection it asks the store &mdash; Google Play, or the App Store
+     on iPhone &mdash; to show its own rating sheet; without one it opens the
+     store listing instead. That is your device&rsquo;s store app doing its own
+     work. BrightWake passes it nothing about you and is told nothing back, not
+     even whether a sheet appeared.</p>
+
   <h2>What the app does not do</h2>
   <ul>
     <li>No accounts, sign-in, or personal details of any kind.</li>
-    <li>No analytics, telemetry, crash reporting or usage tracking.</li>
     <li>No advertising, and no advertising identifiers.</li>
-    <li>No third-party services, and no data sold or shared with anyone.</li>
+    <li>No data sold or shared with anyone for advertising or marketing. The
+        only third-party code is Google Firebase, including the AI assistant,
+        described above, and Google
+        Play&rsquo;s own rating sheet and update check, each handed a request
+        and nothing about you.</li>
     <li>No location, contacts, calendar, microphone, camera or health access.</li>
-    <li>No internet access — there is nowhere for data to go.</li>
+    <li>No alarm, tone, photo or wake-up history leaves your device, except
+        what the AI assistant is sent to answer a question, if you turn it
+        on.</li>
   </ul>
 
   <h2>Permissions, and why each one exists</h2>
   <p>BrightWake asks only for what an alarm clock needs in order to actually wake
-  you. None of these are used to gather information.</p>
+  you, plus the internet access described above. The alarm permissions are not
+  used to gather information.</p>
   <ul>
     <li><strong>Alarms &amp; reminders / exact alarms</strong> — to ring at the
       exact minute you set rather than whenever the system finds convenient.</li>
     <li><strong>Notifications</strong> — the ringing alarm is a notification;
-      without it the alarm screen cannot open.</li>
+      without it the alarm screen cannot open. The optional reminders in
+      Settings are notifications too. They are worked out on your device and
+      nothing about them is sent anywhere.</li>
     <li><strong>Full-screen notifications</strong> (Android) — so the alarm
       appears over the lock screen, the way the built-in clock does.</li>
     <li><strong>Run at startup</strong> (Android) — alarms are not kept by the
@@ -116,21 +317,37 @@
       to keep the tone playing and the screen awake while the alarm rings.</li>
     <li><strong>Ignore battery optimisations</strong> (Android, optional) —
       battery saving can delay an alarm; this keeps an overnight alarm on time.</li>
+    <li><strong>Network state</strong> (Android) &mdash; reading whether the
+      device currently has a connection, so &ldquo;Rate app&rdquo; knows
+      whether to ask for the store&rsquo;s rating sheet or open the listing
+      instead.</li>
+    <li><strong>Internet</strong> &mdash; used only to send the crash reports
+      and usage statistics described above, and to receive &ldquo;Tips and
+      news&rdquo; if you turned it on. Nothing an alarm needs uses it.</li>
   </ul>
   <h2>Choosing a tone or a photo</h2>
   <p>Picking a tone or a photo uses the system's own file and photo pickers.
   Those hand the app one chosen file and grant no access to the rest of your
   library, which is why BrightWake never asks for photo or storage permission.</p>
+  <p>Editing happens on your device. Cropping a photo and trimming a sound are
+  done by the app itself, on the file already in its storage. Nothing is
+  uploaded and no editing service is involved.</p>
+  <p>On Android, the list of alarm sounds is the one your phone already has.
+  BrightWake reads their names to show them and plays them where they are; it
+  copies nothing and changes nothing. iOS provides no way to do this, so there
+  the list is the set built into the app.</p>
   <p>Deleting a tone or wallpaper in the app deletes the copied file.
   Uninstalling the app removes all of it.</p>
 
   <h2>Children</h2>
-  <p>BrightWake is suitable for all ages. Because it collects no data at all, it
-  collects no data from children either.</p>
+  <p>BrightWake is suitable for all ages and is not directed at children. The
+  anonymous crash reports and usage statistics described above are the only
+  data it sends, and they can be switched off in Settings. &ldquo;Tips and
+  news&rdquo; is off unless someone turns it on.</p>
 
   <h2>Changes to this policy</h2>
-  <p>If a future version of the app ever changes what it stores or gains any
-  network capability, this policy will be updated before that version is
+  <p>If a future version of the app ever changes what it stores or what it
+  sends, this policy will be updated before that version is
   released, and the date at the top will change.</p>
 
   <h2>Contact</h2>
