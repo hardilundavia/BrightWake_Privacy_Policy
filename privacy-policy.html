@@ -68,7 +68,7 @@
 <body>
 <main>
   <h1>Privacy Policy for BrightWake</h1>
-  <p class="meta">Last updated 22 December 2026</p>
+  <p class="meta">Last updated 24 December 2026</p>
 
   <div class="lede">
     <p><strong>BrightWake has no accounts and no servers of its own.</strong>
@@ -113,8 +113,8 @@
   <p>BrightWake uses two Google services, Firebase Crashlytics and Google Analytics
      for Firebase, to learn when the app crashes and which features are used.
      Together with the optional &ldquo;Tips and news&rdquo; and &ldquo;AI
-     assistant&rdquo; described below, this is the app&rsquo;s only use of
-     the internet. Nothing an alarm needs
+     assistant&rdquo;, and the check for notices, all described below, this
+     is the app&rsquo;s only use of the internet. Nothing an alarm needs
      depends on it: with no connection the app works exactly the same, and
      reports simply wait.</p>
   <p>You can switch it off at any time in Settings, under &ldquo;Share crash
@@ -152,6 +152,25 @@
         alarms or how you use the app is used to choose them.</li>
     <li>The other reminders on that screen are separate: they are worked out
         on your device and use no internet at all.</li>
+  </ul>
+
+  <h2>Notices on the Alarms screen</h2>
+  <p>Now and then we may need to tell everyone something important &mdash;
+     about safety, or an update. BrightWake checks for such a notice through
+     Firebase Remote Config, a Google service, and when there is one it
+     appears as a picture on the Alarms screen. Tapping it opens a web page
+     or the Play Store.</p>
+  <ul>
+    <li>The check is made when the app opens and is online, at most about
+        once an hour. It sends the app&rsquo;s version, the phone&rsquo;s
+        language and time zone, and a random installation identifier that
+        says nothing about who you are. Offline, nothing is sent and the
+        last answer is used.</li>
+    <li>The picture is downloaded once from the address in the notice and
+        kept on your device until the notice changes.</li>
+    <li>Nothing you create is sent &mdash; no alarms, tones, photos or
+        wake-up history &mdash; and nothing about you is used to choose a
+        notice: everyone gets the same one.</li>
   </ul>
 
   <h2>AI assistant</h2>
